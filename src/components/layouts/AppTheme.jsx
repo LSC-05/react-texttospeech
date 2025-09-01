@@ -45,4 +45,9 @@ const theme = createTheme({
   },
 });
 
-export const AppTheme = (props) => <>{props.children}</>;
+export const AppTheme = (props) => (
+  <ThemeProvider theme={theme}>
+    <CssBaseline />
+    {props.children}
+  </ThemeProvider>
+)
